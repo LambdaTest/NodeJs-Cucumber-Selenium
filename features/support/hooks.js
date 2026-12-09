@@ -22,7 +22,7 @@ const myTunnel = new lambdaTunnel();
 // --- Helper: create LambdaTest session ---
 async function createLambdaTestSession(config, caps) {
   const gridUrl = `https://${config.user}:${config.key}@${config.server}/wd/hub`;
-  console.log(`Connecting to: ${gridUrl}`);
+  console.log(`Connecting to: ${config.server}`);
 
   return new Builder().usingServer(gridUrl).withCapabilities(caps).build();
 }
